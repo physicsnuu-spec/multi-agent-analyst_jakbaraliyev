@@ -9,6 +9,8 @@ Built on the **Chinook** sample database (a music store: customers, invoices, tr
 plus two custom company-policy documents for the RAG side.
 
 ---
+🔗 **Live demo**: https://sizning-render-url.onrender.com
+📦 **GitHub**: https://github.com/physicsnuu-spec/multi-agent-analyst_jakbaraliyev
 
 ## 1. Architecture
 
