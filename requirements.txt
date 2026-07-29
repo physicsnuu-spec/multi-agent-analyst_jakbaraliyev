@@ -1,0 +1,32 @@
+# --- Core LLM / orchestration ---
+langchain>=0.3.0
+langchain-openai>=0.2.0
+langchain-community>=0.3.0
+langgraph>=0.2.0
+pydantic>=2.7.0
+
+# --- Vector store ---
+qdrant-client>=1.11.0
+langchain-qdrant>=0.2.0
+
+# --- SQL agent ---
+# (sqlite3 is in the Python standard library, no install needed)
+
+# --- Code agent ---
+langchain-experimental>=0.3.0
+
+# --- Web search agent (optional, skips gracefully if no key) ---
+tavily-python>=0.5.0
+
+# --- Evaluation ---
+ragas>=0.2.0
+datasets>=2.20.0
+
+# --- Observability (optional, skips gracefully if no key) ---
+langfuse>=2.50.0
+
+# --- Frontend / serving ---
+gradio>=4.44.0
+
+# --- Utilities ---
+python-dotenv>=1.0.0

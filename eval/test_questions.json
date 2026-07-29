@@ -1,0 +1,52 @@
+[
+  {
+    "question": "How many customers does Chinook have?",
+    "reference": "Chinook has 59 customers.",
+    "type": "sql"
+  },
+  {
+    "question": "Which country generates the most revenue?",
+    "reference": "The USA generates the most revenue, about $523.",
+    "type": "sql"
+  },
+  {
+    "question": "What are the main reasons customers churn from Chinook?",
+    "reference": "Price sensitivity, catalog gaps, poor discovery experience, billing friction, and competing subscription services.",
+    "type": "rag"
+  },
+  {
+    "question": "Does Chinook currently have a personalized recommendation engine?",
+    "reference": "No, it does not yet; it is the top-requested product improvement.",
+    "type": "rag"
+  },
+  {
+    "question": "What is Chinook's refund policy?",
+    "reference": "Refunds within 14 days if a track is corrupted or fails to download, unless played more than 3 times.",
+    "type": "rag"
+  },
+  {
+    "question": "How many tracks are in the catalog?",
+    "reference": "There are 3503 tracks.",
+    "type": "sql"
+  },
+  {
+    "question": "What is the average invoice total?",
+    "reference": "The average invoice total should be computed from the Invoice table.",
+    "type": "sql"
+  },
+  {
+    "question": "What support tier does a customer get if they spent $60 in the last year?",
+    "reference": "Premium support: live chat, response within 4 hours.",
+    "type": "rag"
+  },
+  {
+    "question": "How many albums are in the catalog, and what's the average number of tracks per album?",
+    "reference": "347 albums; average tracks per album computed by dividing total tracks by total albums.",
+    "type": "sql+code"
+  },
+  {
+    "question": "Which genres have the most licensing restrictions?",
+    "reference": "Classical and Latin genres, due to regional distribution agreements.",
+    "type": "rag"
+  }
+]
