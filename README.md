@@ -9,7 +9,7 @@ Built on the **Chinook** sample database (a music store: customers, invoices, tr
 plus two custom company-policy documents for the RAG side.
 
 ---
-🔗 **Live demo**: https://sizning-render-url.onrender.com
+🔗 **Live demo**: https://multi-agent-analyst-jakbaraliyev.onrender.com
 📦 **GitHub**: https://github.com/physicsnuu-spec/multi-agent-analyst_jakbaraliyev
 
 ## 1. Architecture
@@ -67,7 +67,7 @@ always terminates, even if the supervisor keeps mis-routing.
 | F11 | Evaluation harness | `eval/run_eval.py`, `eval/test_questions.json` |
 | F12 | Observability (Langfuse) | `app/observability.py` |
 | F13 | Streaming frontend | `app/main.py` |
-| F14 | Deployment | `app/main.py` (`demo.launch(share=True)`) |
+| F14 | Deployment | `app/main.py` (Render: `server_name=0.0.0.0` + `$PORT`; local: `demo.launch(share=True)`) |
 
 ## 3. Setup (do this tonight, before the demo)
 
